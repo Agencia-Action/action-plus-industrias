@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Action+ | Indústrias que crescem de verdade</title>
+  <meta name="description" content="A Action+ trabalha com indústrias que têm recursos para investir em transformação real. Crescimento não é sobre clicks. É sobre estrutura." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Meta Pixel -->
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '2171524700055992');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2171524700055992&ev=PageView&noscript=1" /></noscript>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --black:   #00121D;
+      --dark:    #0C2335;
+      --dark-2:  #042D46;
+      --dark-3:  #073559;
+      --green:   #91FF56;
+      --green-l: #B0FF80;
+      --green-d: #4DC149;
+      --white:   #FFFFFF;
+      --g1:      #F6FBFF;
+      --g2:      #A3C6D5;
+      --g3:      #4A6070;
+      --red:     #FF4545;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--black);
+      color: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ── NAV ─────────────────────────────────────────── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 48px;
+      height: 70px;
+      background: rgba(0,18,29,0.94);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(145,255,86,0.08);
+    }
+
+    .logo { display: flex; align-items: center; text-decoration: none; }
+    .logo-text {
+      font-size: 20px;
+      font-weight: 900;
+      color: var(--white);
+      letter-spacing: -0.5px;
+    }
+    .logo-plus { color: var(--green); }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 24px;
+      background: var(--green);
+      color: var(--black);
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 4px;
+      letter-spacing: 0.3px;
+      transition: background .2s, transform .15s;
+    }
+    .nav-cta:hover { background: var(--green-l); transform: translateY(-1px); }
+
+    /* ── HERO ────────────────────────────────────────── */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      padding: 100px 48px 80px;
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse 70% 70% at 70% 50%, rgba(145,255,86,0.06) 0%, transparent 70%),
+        radial-gradient(ellipse 40% 40% at 10% 90%, rgba(145,255,86,0.03) 0%, transparent 60%),
+        var(--black);
+    }
+
+    .hero-grid {
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(rgba(145,255,86,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(145,255,86,0.03) 1px, transparent 1px);
+      background-size: 64px 64px;
+      mask-image: radial-gradient(ellipse at center, black 0%, transparent 75%);
+    }
+
+    .hero-inner {
+      position: relative;
+      max-width: 1160px;
+      margin: 0 auto;
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 72px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      border: 1px solid rgba(145,255,86,0.3);
+      border-radius: 100px;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--green);
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      margin-bottom: 32px;
+    }
+    .hero-badge-dot {
+      width: 6px; height: 6px;
+      background: var(--green);
+      border-radius: 50%;
+      animation: blink 2s infinite;
+    }
+    @keyframes blink { 0%,100%{opacity:1} 50%{opacity:.25} }
+
+    .hero-headline {
+      font-size: clamp(38px, 4.8vw, 66px);
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: -2.5px;
+      margin-bottom: 28px;
+    }
+    .hero-headline em { font-style: normal; color: var(--green); }
+
+    .hero-sub {
+      font-size: clamp(15px, 1.6vw, 18px);
+      color: var(--g2);
+      max-width: 560px;
+      line-height: 1.7;
+      margin-bottom: 44px;
+    }
+    .hero-sub strong { color: var(--g1); font-weight: 600; }
+
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 16px 30px;
+      background: var(--green);
+      color: var(--black);
+      font-size: 15px;
+      font-weight: 700;
+      border-radius: 4px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: background .2s, transform .15s, box-shadow .2s;
+    }
+    .btn-primary:hover {
+      background: var(--green-l);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 32px rgba(145,255,86,0.28);
+    }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 15px 22px;
+      background: transparent;
+      color: var(--g2);
+      font-size: 14px;
+      font-weight: 500;
+      border: 1px solid var(--g3);
+      border-radius: 4px;
+      text-decoration: none;
+      transition: color .2s, border-color .2s;
+    }
+    .btn-ghost:hover { color: var(--white); border-color: var(--g2); }
+
+    /* ── HERO RIGHT — RESULT CARD ─────────────────────── */
+    .hero-visual { position: relative; }
+
+    .hero-result-card {
+      background: var(--dark-2);
+      border: 1px solid rgba(145,255,86,0.14);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 40px 100px rgba(0,0,0,0.5), 0 0 0 1px rgba(145,255,86,0.06);
+    }
+
+    .hrc-head {
+      background: var(--dark-3);
+      padding: 18px 26px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(145,255,86,0.08);
+    }
+    .hrc-logo { font-size: 16px; font-weight: 900; }
+    .hrc-logo .p { color: var(--green); }
+    .hrc-live {
+      display: flex; align-items: center; gap: 6px;
+      font-size: 10px; font-weight: 700;
+      color: var(--green); letter-spacing: 1.5px; text-transform: uppercase;
+    }
+    .hrc-live-dot {
+      width: 6px; height: 6px; border-radius: 50%;
+      background: var(--green);
+      animation: blink 2s infinite;
+    }
+
+    .hrc-body { padding: 28px 26px 32px; display: flex; flex-direction: column; gap: 24px; }
+
+    .hrc-metric { display: flex; flex-direction: column; gap: 6px; }
+    .hrc-num {
+      font-size: 36px; font-weight: 900;
+      color: var(--green); letter-spacing: -1.5px; line-height: 1;
+    }
+    .hrc-lbl { font-size: 12px; color: var(--g2); font-weight: 500; letter-spacing: .5px; }
+    .hrc-bar {
+      height: 3px; background: rgba(145,255,86,0.1);
+      border-radius: 2px; margin-top: 4px; overflow: hidden;
+    }
+    .hrc-fill { height: 100%; background: var(--green); border-radius: 2px; }
+
+    .hrc-divider { height: 1px; background: rgba(145,255,86,0.06); margin: 0; }
+
+    .hrc-footer {
+      padding: 18px 26px;
+      background: var(--dark-3);
+      border-top: 1px solid rgba(145,255,86,0.08);
+      font-size: 12px;
+      color: var(--g3);
+      text-align: center;
+      letter-spacing: .3px;
+    }
+
+    .hero-float {
+      position: absolute;
+      bottom: -18px;
+      right: -18px;
+      background: var(--green);
+      color: var(--black);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 12px 18px;
+      border-radius: 10px;
+      max-width: 200px;
+      line-height: 1.4;
+      box-shadow: 0 12px 40px rgba(145,255,86,0.3);
+    }
+
+    /* ── STATEMENT ───────────────────────────────────── */
+    .statement {
+      padding: 100px 48px;
+      background: var(--dark);
+    }
+    .statement-inner { max-width: 880px; margin: 0 auto; text-align: center; }
+
+    .statement-quote {
+      font-size: clamp(22px, 2.8vw, 36px);
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--g1);
+      letter-spacing: -0.5px;
+      margin-bottom: 28px;
+    }
+    .statement-quote em { font-style: normal; color: var(--green); }
+
+    .statement-line { width: 48px; height: 2px; background: var(--green); margin: 0 auto 28px; }
+
+    .statement-body {
+      font-size: 17px;
+      color: var(--g2);
+      line-height: 1.8;
+      max-width: 660px;
+      margin: 0 auto;
+    }
+
+    /* ── DORES ───────────────────────────────────────── */
+    .dores { padding: 100px 48px; background: var(--black); }
+
+    .dores-head { max-width: 1100px; margin: 0 auto 64px; }
+
+    .section-label {
+      display: inline-block;
+      font-size: 11px; font-weight: 700;
+      letter-spacing: 2.5px; text-transform: uppercase;
+      color: var(--green); margin-bottom: 18px;
+    }
+    .section-title {
+      font-size: clamp(28px, 3.4vw, 46px);
+      font-weight: 900;
+      line-height: 1.1;
+      letter-spacing: -1.5px;
+      margin-bottom: 18px;
+    }
+    .section-sub {
+      font-size: 17px; color: var(--g2);
+      max-width: 600px; line-height: 1.7;
+    }
+    .gold-line { width: 52px; height: 3px; background: linear-gradient(90deg,var(--green),transparent); margin: 24px 0; }
+
+    .dores-grid {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+      background: rgba(145,255,86,0.06);
+    }
+
+    .dor-card {
+      background: var(--dark);
+      padding: 52px 40px;
+      border-top: 3px solid transparent;
+      transition: background .25s, border-color .25s;
+    }
+    .dor-card:hover { background: var(--dark-2); border-color: var(--red); }
+
+    .dor-num {
+      font-size: 11px; font-weight: 700;
+      letter-spacing: 2px; text-transform: uppercase;
+      color: rgba(255,69,69,0.6); margin-bottom: 20px;
+    }
+
+    .dor-icon {
+      width: 48px; height: 48px;
+      background: rgba(255,69,69,0.08);
+      border: 1px solid rgba(255,69,69,0.15);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 24px;
+    }
+    .dor-icon svg { width: 22px; height: 22px; stroke: var(--red); }
+
+    .dor-title {
+      font-size: 19px; font-weight: 800;
+      margin-bottom: 14px; line-height: 1.2;
+      letter-spacing: -0.3px;
+    }
+
+    .dor-text { font-size: 14px; color: var(--g2); line-height: 1.75; }
+
+    .dor-tag {
+      display: inline-block;
+      margin-top: 20px;
+      font-size: 11px; font-weight: 700;
+      color: rgba(255,69,69,0.7);
+      letter-spacing: 1px; text-transform: uppercase;
+    }
+
+    /* ── PILLARS ─────────────────────────────────────── */
+    .pillars { padding: 100px 48px; background: var(--dark); }
+
+    .pillars-head { max-width: 1100px; margin: 0 auto 64px; }
+
+    .pillars-grid {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+      background: rgba(145,255,86,0.05);
+    }
+
+    .pillar-card {
+      background: var(--dark-2);
+      padding: 52px 40px;
+      position: relative; overflow: hidden;
+      transition: background .25s;
+    }
+    .pillar-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0;
+      height: 2px; background: var(--green);
+      transform: scaleX(0); transform-origin: left;
+      transition: transform .3s;
+    }
+    .pillar-card:hover { background: var(--dark-3); }
+    .pillar-card:hover::before { transform: scaleX(1); }
+
+    .pillar-num {
+      font-size: 96px; font-weight: 900;
+      color: transparent;
+      -webkit-text-stroke: 2px rgba(145,255,86,0.3);
+      letter-spacing: -6px;
+      line-height: 1; margin-bottom: 28px;
+      transition: -webkit-text-stroke .3s;
+    }
+    .pillar-card:hover .pillar-num {
+      -webkit-text-stroke: 2px rgba(145,255,86,0.6);
+    }
+
+    .pillar-label {
+      font-size: 10px; font-weight: 700;
+      letter-spacing: 2px; text-transform: uppercase;
+      color: var(--green); margin-bottom: 12px;
+    }
+
+    .pillar-title {
+      font-size: 20px; font-weight: 800;
+      margin-bottom: 16px; line-height: 1.2;
+      letter-spacing: -0.3px;
+    }
+    .pillar-text { font-size: 14px; color: var(--g2); line-height: 1.8; }
+
+    /* ── WHY ─────────────────────────────────────────── */
+    .why { padding: 100px 48px; background: var(--black); }
+
+    .why-inner { max-width: 1100px; margin: 0 auto; }
+
+    .why-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 80px; align-items: start; margin-top: 60px;
+    }
+
+    .why-list { list-style: none; display: flex; flex-direction: column; gap: 0; }
+
+    .why-item {
+      display: flex; gap: 18px; align-items: flex-start;
+      padding: 28px 24px; margin: 0 -24px;
+      border-radius: 10px;
+      transition: background .2s;
+      cursor: default;
+    }
+    .why-item:hover { background: rgba(145,255,86,0.04); }
+
+    .why-icon {
+      width: 42px; height: 42px; flex-shrink: 0;
+      background: rgba(145,255,86,0.06);
+      border: 1px solid rgba(145,255,86,0.12);
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      transition: background .2s, border-color .2s;
+      margin-top: 2px;
+    }
+    .why-item:hover .why-icon {
+      background: rgba(145,255,86,0.15);
+      border-color: rgba(145,255,86,0.4);
+    }
+
+    .why-check {
+      width: 18px; height: 18px;
+      stroke: var(--green); fill: none;
+      stroke-width: 2.5;
+      stroke-linecap: round; stroke-linejoin: round;
+      opacity: 0;
+      transform: scale(0.5);
+      transition: opacity .2s, transform .2s;
+    }
+    .why-item:hover .why-check { opacity: 1; transform: scale(1); }
+
+    .why-text-wrap {}
+    .why-item-title {
+      font-size: 15px; font-weight: 700;
+      margin-bottom: 6px; color: var(--white);
+    }
+    .why-item-text { font-size: 14px; color: var(--g2); line-height: 1.7; }
+
+    .why-right { display: flex; flex-direction: column; gap: 16px; }
+
+    .stat-card {
+      background: var(--dark-2);
+      border: 1px solid rgba(145,255,86,0.1);
+      border-radius: 14px;
+      padding: 32px 28px;
+      transition: transform .25s, border-color .25s, box-shadow .25s;
+      cursor: default;
+    }
+    .stat-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(145,255,86,0.28);
+      box-shadow: 0 20px 60px rgba(145,255,86,0.08);
+    }
+    .stat-num {
+      font-size: 44px; font-weight: 900;
+      color: var(--green); letter-spacing: -2px; line-height: 1;
+      margin-bottom: 8px;
+    }
+    .stat-lbl { font-size: 15px; font-weight: 600; color: var(--g1); margin-bottom: 4px; }
+    .stat-sub { font-size: 12px; color: var(--g3); }
+
+    /* ── TESTIMONIALS ────────────────────────────────── */
+    .testimonials { padding: 100px 48px; background: var(--dark); }
+
+    .testi-head { max-width: 1100px; margin: 0 auto 56px; }
+
+    .testi-grid {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+    }
+
+    .testi-card {
+      background: var(--dark-2);
+      border: 1px solid rgba(255,255,255,0.05);
+      border-radius: 14px; padding: 36px 30px;
+      transition: border-color .25s, transform .25s;
+    }
+    .testi-card:hover { border-color: rgba(145,255,86,0.18); transform: translateY(-4px); }
+
+    .testi-stars { display: flex; gap: 4px; margin-bottom: 20px; }
+    .star { width: 13px; height: 13px; fill: var(--green); }
+
+    .testi-text {
+      font-size: 15px; color: var(--g1);
+      line-height: 1.75; margin-bottom: 28px;
+      font-style: italic;
+    }
+
+    .testi-author { display: flex; align-items: center; gap: 14px; }
+
+    .testi-av {
+      width: 44px; height: 44px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--green-d), var(--green));
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 900; font-size: 15px; color: var(--black);
+      flex-shrink: 0;
+    }
+
+    .testi-name { font-size: 14px; font-weight: 700; color: var(--white); }
+    .testi-role { font-size: 12px; color: var(--g3); margin-top: 2px; }
+
+    /* ── FORM ────────────────────────────────────────── */
+    .form-section {
+      padding: 100px 48px;
+      background: var(--black);
+      position: relative; overflow: hidden;
+    }
+    .form-section::before {
+      content: '';
+      position: absolute; top: -200px; right: -200px;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(145,255,86,0.05) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .form-wrap {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 80px; align-items: start;
+    }
+
+    .form-criteria { list-style: none; display: flex; flex-direction: column; gap: 14px; margin-top: 36px; }
+    .form-criteria li { display: flex; align-items: flex-start; gap: 12px; font-size: 14px; color: var(--g2); line-height: 1.5; }
+
+    .fc-check {
+      width: 20px; height: 20px;
+      background: rgba(145,255,86,0.1); border-radius: 4px;
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px;
+    }
+    .fc-check svg { width: 11px; height: 11px; stroke: var(--green); fill: none; stroke-width: 2.5; }
+
+    .form-box {
+      background: var(--dark);
+      border: 1px solid rgba(145,255,86,0.1);
+      border-radius: 18px; padding: 48px 40px;
+    }
+
+    .form-box-title { font-size: 22px; font-weight: 800; margin-bottom: 8px; }
+    .form-box-sub { font-size: 14px; color: var(--g2); margin-bottom: 36px; line-height: 1.6; }
+
+    .fg { margin-bottom: 18px; }
+    .fl {
+      display: block; font-size: 11px; font-weight: 700;
+      color: var(--g2); text-transform: uppercase;
+      letter-spacing: .8px; margin-bottom: 7px;
+    }
+    .fi, .fs, .ft {
+      width: 100%; padding: 14px 16px;
+      background: var(--dark-2);
+      border: 1px solid rgba(255,255,255,0.07);
+      border-radius: 6px; color: var(--white);
+      font-size: 15px; font-family: 'Inter', sans-serif;
+      outline: none; appearance: none;
+      transition: border-color .2s, box-shadow .2s;
+    }
+    .fi::placeholder, .ft::placeholder { color: var(--g3); }
+    .fi:focus, .fs:focus, .ft:focus {
+      border-color: var(--green);
+      box-shadow: 0 0 0 3px rgba(145,255,86,0.1);
+    }
+    .fs {
+      cursor: pointer;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%234A6070' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat; background-position: right 14px center; padding-right: 40px;
+    }
+    .fs option { background: var(--dark-2); }
+    .ft { resize: vertical; min-height: 96px; }
+    .fr { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+
+    .fsub {
+      width: 100%; padding: 17px;
+      background: var(--green); color: var(--black);
+      font-size: 15px; font-weight: 700;
+      font-family: 'Inter', sans-serif;
+      border: none; border-radius: 6px;
+      cursor: pointer; margin-top: 6px;
+      transition: background .2s, transform .15s, box-shadow .2s;
+    }
+    .fsub:hover { background: var(--green-l); transform: translateY(-1px); box-shadow: 0 8px 24px rgba(145,255,86,0.28); }
+    .fsub:active { transform: translateY(0); }
+
+    .fdisclaimer { font-size: 11px; color: var(--g3); text-align: center; margin-top: 14px; line-height: 1.5; }
+
+    /* ── FOOTER ──────────────────────────────────────── */
+    footer {
+      background: var(--dark);
+      border-top: 1px solid rgba(255,255,255,0.04);
+      padding: 36px 48px;
+      display: flex; align-items: center;
+      justify-content: space-between; flex-wrap: wrap; gap: 20px;
+    }
+    .footer-links { display: flex; gap: 28px; list-style: none; }
+    .footer-links a { font-size: 13px; color: var(--g3); text-decoration: none; transition: color .2s; }
+    .footer-links a:hover { color: var(--g1); }
+    .footer-copy { font-size: 12px; color: var(--g3); }
+
+    /* ── SUCCESS MSG ─────────────────────────────────── */
+    #form-success { text-align: center; padding: 32px 0; display: none; }
+    #success-icon { font-size: 48px; margin-bottom: 16px; color: var(--green); }
+
+    /* ── RESPONSIVE ──────────────────────────────────── */
+    @media (max-width: 1000px) {
+      nav { padding: 0 24px; }
+      .hero, .statement, .dores, .pillars, .why, .testimonials, .form-section { padding-left: 24px; padding-right: 24px; }
+      footer { padding: 28px 24px; }
+
+      .hero-inner { grid-template-columns: 1fr; gap: 48px; }
+      .hero-visual { display: none; }
+
+      .dores-grid, .pillars-grid { grid-template-columns: 1fr; }
+      .why-grid { grid-template-columns: 1fr; gap: 48px; }
+      .form-wrap { grid-template-columns: 1fr; gap: 48px; }
+      .testi-grid { grid-template-columns: 1fr; }
+      .fr { grid-template-columns: 1fr; }
+
+      footer { flex-direction: column; align-items: flex-start; }
+    }
+
+    @media (max-width: 600px) {
+      .hero { padding: 100px 20px 64px; }
+      .hero-actions { flex-direction: column; }
+      .btn-primary, .btn-ghost { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── NAV ──────────────────────────────────────────── -->
+<nav>
+  <a href="#" class="logo">
+    <span class="logo-text">action<span class="logo-plus">+</span></span>
+  </a>
+  <a href="#formulario" class="nav-cta">Quero ser avaliado</a>
+</nav>
+
+<!-- ── HERO ─────────────────────────────────────────── -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-inner">
+
+    <div class="hero-left">
+      <div class="hero-badge"><span class="hero-badge-dot"></span>Assessoria estratégica para indústrias</div>
+
+      <h1 class="hero-headline">
+        Indústrias de verdade<br />
+        escolhem a <em>Action+</em>.<br />
+        Porque sabem que<br />
+        crescimento não é sobre<br />
+        clicks. É sobre <em>estrutura</em>.
+      </h1>
+
+      <p class="hero-sub">
+        Tivemos muitos clientes. Mas escolhemos trabalhar apenas com quem tem
+        <strong>recursos para investir em transformação real</strong> e mercado preparado para crescer.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#formulario" class="btn-primary">
+          Quero ser avaliado
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#metodologia" class="btn-ghost">Entender a metodologia</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-result-card">
+        <div class="hrc-head">
+          <span class="hrc-logo">action<span class="p">+</span></span>
+          <span class="hrc-live"><span class="hrc-live-dot"></span>Resultados reais</span>
+        </div>
+        <div class="hrc-body">
+          <div class="hrc-metric">
+            <span class="hrc-num">+340%</span>
+            <span class="hrc-lbl">Crescimento médio de receita</span>
+            <div class="hrc-bar"><div class="hrc-fill" style="width:85%"></div></div>
+          </div>
+          <div class="hrc-metric">
+            <span class="hrc-num">+10 anos</span>
+            <span class="hrc-lbl">De experiência com indústrias</span>
+            <div class="hrc-bar"><div class="hrc-fill" style="width:100%"></div></div>
+          </div>
+          <div class="hrc-metric">
+            <span class="hrc-num">100%</span>
+            <span class="hrc-lbl">Índice de indicação (NPS máximo)</span>
+            <div class="hrc-bar"><div class="hrc-fill" style="width:100%"></div></div>
+          </div>
+        </div>
+        <div class="hrc-footer">Baseado em clientes industriais ativos — últimos 3 anos</div>
+      </div>
+      <div class="hero-float">
+        "Crescimento real. Não métricas de vaidade."
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── STATEMENT ─────────────────────────────────────── -->
+<div class="statement">
+  <div class="statement-inner">
+    <p class="statement-quote">
+      "Não trabalhamos com todo mundo.<br />
+      Trabalhamos com quem está pronto para <em>crescer de verdade</em>."
+    </p>
+    <div class="statement-line"></div>
+    <p class="statement-body">
+      A maioria das agências vende campanhas. A Action+ vende estrutura. Antes de qualquer ação, mapeamos
+      o seu mercado, analisamos seus dados, entendemos seus processos e construímos um sistema de crescimento
+      sustentável. Indústrias que chegam até nós não estão procurando likes. Estão procurando resultado real.
+    </p>
+  </div>
+</div>
+
+<!-- ── DORES ─────────────────────────────────────────── -->
+<section class="dores">
+  <div class="dores-head">
+    <span class="section-label">Você reconhece isso?</span>
+    <h2 class="section-title">As dores que sua indústria<br />carrega todo dia</h2>
+    <div class="gold-line"></div>
+    <p class="section-sub">Antes da solução, precisamos ser honestos sobre o problema. Essas situações custam receita, tempo e credibilidade.</p>
+  </div>
+
+  <div class="dores-grid">
+
+    <div class="dor-card">
+      <div class="dor-num">Dor 01</div>
+      <div class="dor-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+        </svg>
+      </div>
+      <h3 class="dor-title">Um profissional de marketing para toda a indústria</h3>
+      <p class="dor-text">Uma pessoa responsável por redes sociais, campanhas, eventos, branding, e-mail e estratégia comercial. Ao mesmo tempo. O resultado é o mesmo sempre: mediocridade em tudo, excelência em nada. Sua indústria merece mais do que isso.</p>
+      <span class="dor-tag">Reconhece isso?</span>
+    </div>
+
+    <div class="dor-card">
+      <div class="dor-num">Dor 02</div>
+      <div class="dor-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6M9 13h4"/>
+        </svg>
+      </div>
+      <h3 class="dor-title">Agência pequena que promete mas não entende o seu setor</h3>
+      <p class="dor-text">Eles criaram posts bonitos. Fizeram anúncios. Geraram alcance. Mas as vendas não vieram porque eles nunca entenderam o ciclo de compra da sua indústria, os decisores do seu cliente, nem o ticket que você opera. Resultado? Verba queimada.</p>
+      <span class="dor-tag">Reconhece isso?</span>
+    </div>
+
+    <div class="dor-card">
+      <div class="dor-num">Dor 03</div>
+      <div class="dor-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+        </svg>
+      </div>
+      <h3 class="dor-title">Endomarketing desalinhado, sem estratégia e sem direção</h3>
+      <p class="dor-text">O time comercial vai numa direção. O marketing vai em outra. A mensagem chega diferente para cada cliente. Sem consistência interna, não existe consistência externa. Sua indústria perde autoridade de mercado todos os dias que isso continua.</p>
+      <span class="dor-tag">Reconhece isso?</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── PILLARS ────────────────────────────────────────── -->
+<section class="pillars" id="metodologia">
+  <div class="pillars-head">
+    <span class="section-label">Nossa metodologia</span>
+    <h2 class="section-title">Mapeamos sua indústria</h2>
+    <div class="gold-line"></div>
+    <p class="section-sub">Três pilares aplicados na sequência certa, com profundidade real, para quem está pronto para crescer.</p>
+  </div>
+
+  <div class="pillars-grid">
+
+    <div class="pillar-card">
+      <div class="pillar-num">01</div>
+      <div class="pillar-label">Inteligência de Mercado</div>
+      <h3 class="pillar-title">Deciframos seu mercado antes de qualquer movimento</h3>
+      <p class="pillar-text">Mapeamos concorrentes, oportunidades ocultas, gargalos estruturais e tendências do seu setor. Nenhuma decisão sai do escuro. Apenas estratégia baseada em dados reais do seu segmento. Sem achismo.</p>
+    </div>
+
+    <div class="pillar-card">
+      <div class="pillar-num">02</div>
+      <div class="pillar-label">Metodologia Real</div>
+      <h3 class="pillar-title">Métodos testados. Sem frameworks mágicos ou receitas prontas</h3>
+      <p class="pillar-text">Aplicamos o que funciona de verdade no seu segmento: ciclos de venda longos, múltiplos decisores e alto ticket. Simplicidade e eficácia. O que não tem resultado comprovado, não entra na sua estratégia.</p>
+    </div>
+
+    <div class="pillar-card">
+      <div class="pillar-num">03</div>
+      <div class="pillar-label">Crescimento de Vendas</div>
+      <h3 class="pillar-title">Novos clientes entrando. Receita crescendo. Market share expandindo</h3>
+      <p class="pillar-text">Enquanto seu concorrente dorme, sua indústria avança. Isso não é promessa. É o que entregamos para cada cliente que tem estrutura, mercado e comprometimento com transformação real.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── WHY ───────────────────────────────────────────── -->
+<section class="why">
+  <div class="why-inner">
+    <span class="section-label">Por que a Action+</span>
+    <h2 class="section-title">O que nos separa<br />de qualquer outra agência</h2>
+    <div class="gold-line"></div>
+
+    <div class="why-grid">
+
+      <ul class="why-list">
+        <li class="why-item">
+          <div class="why-icon">
+            <svg class="why-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <div class="why-text-wrap">
+            <p class="why-item-title">Recusamos mais clientes do que aceitamos</p>
+            <p class="why-item-text">Somos seletivos. Trabalhamos apenas com indústrias que têm estrutura, mercado e recurso para crescer. Isso garante foco e resultado.</p>
+          </div>
+        </li>
+        <li class="why-item">
+          <div class="why-icon">
+            <svg class="why-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <div class="why-text-wrap">
+            <p class="why-item-title">Diagnóstico antes de qualquer proposta</p>
+            <p class="why-item-text">Não vendemos solução pronta. Começamos entendendo seu negócio a fundo. Mergulhamos na sua realidade antes de desenhar qualquer estratégia.</p>
+          </div>
+        </li>
+        <li class="why-item">
+          <div class="why-icon">
+            <svg class="why-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <div class="why-text-wrap">
+            <p class="why-item-title">Time 360º dedicado ao seu setor</p>
+            <p class="why-item-text">Não há estagiário gerindo sua conta. Um time completo com experiência industrial acompanha cada etapa. Você tem especialistas, não fornecedor.</p>
+          </div>
+        </li>
+        <li class="why-item">
+          <div class="why-icon">
+            <svg class="why-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <div class="why-text-wrap">
+            <p class="why-item-title">Relatórios de performance em tempo real</p>
+            <p class="why-item-text">Você sabe exatamente para onde vai cada real investido. Dashboards estratégicos mensais. Transparência total. Nenhuma surpresa no final do mês.</p>
+          </div>
+        </li>
+      </ul>
+
+      <div class="why-right">
+        <div class="stat-card">
+          <div class="stat-num">+340%</div>
+          <div class="stat-lbl">Crescimento médio de receita</div>
+          <div class="stat-sub">em clientes industriais nos primeiros 18 meses</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">+10 anos</div>
+          <div class="stat-lbl">De experiência com indústrias complexas</div>
+          <div class="stat-sub">B2B, B2C e canais múltiplos de distribuição</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">100%</div>
+          <div class="stat-lbl">Dos clientes indicam a Action+</div>
+          <div class="stat-sub">NPS máximo — satisfação que não depende de pesquisa</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── TESTIMONIALS ──────────────────────────────────── -->
+<section class="testimonials">
+  <div class="testi-head">
+    <span class="section-label">O que dizem sobre nós</span>
+    <h2 class="section-title">Quem já escolheu estrutura<br />não volta para o improviso</h2>
+  </div>
+  <div class="testi-grid">
+
+    <div class="testi-card">
+      <div class="testi-stars">
+        <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      </div>
+      <p class="testi-text">"Nunca acreditei que uma agência pudesse entender tão bem o complexo ambiente industrial que vivemos. A Action+ chegou, mapeou, estruturou e entregou. Foi transformação de verdade."</p>
+      <div class="testi-author">
+        <div class="testi-av">RM</div>
+        <div>
+          <div class="testi-name">Ricardo Mendonça</div>
+          <div class="testi-role">Diretor Comercial · Indústria Metalúrgica</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testi-card">
+      <div class="testi-stars">
+        <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      </div>
+      <p class="testi-text">"Havíamos tentado várias agências antes. Nenhuma entendia o ciclo longo de venda nem o perfil dos nossos decisores. A Action+ entendeu no primeiro diagnóstico. Mudou tudo."</p>
+      <div class="testi-author">
+        <div class="testi-av">CS</div>
+        <div>
+          <div class="testi-name">Cláudia Souza</div>
+          <div class="testi-role">CEO · Distribuidora Agroindustrial</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testi-card">
+      <div class="testi-stars">
+        <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      </div>
+      <p class="testi-text">"O retorno sobre investimento que tivemos em 12 meses com a Action+ superou 5 anos de esforço interno. Estrutura é exatamente a palavra certa para descrever o trabalho deles."</p>
+      <div class="testi-author">
+        <div class="testi-av">FP</div>
+        <div>
+          <div class="testi-name">Felipe Pacheco</div>
+          <div class="testi-role">Sócio-Fundador · Grupo Industrial do Nordeste</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── FORM ──────────────────────────────────────────── -->
+<div class="form-section" id="formulario">
+  <div class="form-wrap">
+
+    <div>
+      <span class="section-label">Avaliação gratuita</span>
+      <h2 class="section-title">Sua indústria está<br />pronta para crescer?</h2>
+      <div class="gold-line"></div>
+      <p class="section-sub">Não aceitamos todos. Realizamos uma avaliação estratégica para entender se há fit real entre o seu momento e nossa metodologia.</p>
+
+      <ul class="form-criteria">
+        <li>
+          <div class="fc-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          Indústrias com faturamento acima de R$ 5M/ano
+        </li>
+        <li>
+          <div class="fc-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          Setores com mercado em expansão ou disputa por share
+        </li>
+        <li>
+          <div class="fc-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          Decisores comprometidos com transformação de longo prazo
+        </li>
+        <li>
+          <div class="fc-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          Orçamento dedicado a marketing e crescimento estruturado
+        </li>
+      </ul>
+    </div>
+
+    <div class="form-box">
+      <h3 class="form-box-title">Solicite sua avaliação</h3>
+      <p class="form-box-sub">Nossa equipe analisa cada solicitação individualmente antes de entrar em contato.</p>
+
+      <form id="lead-form">
+        <div class="fr">
+          <div class="fg"><label class="fl" for="nome">Nome completo</label><input class="fi" type="text" id="nome" name="nome" placeholder="Seu nome" required /></div>
+          <div class="fg"><label class="fl" for="cargo">Cargo</label><input class="fi" type="text" id="cargo" name="cargo" placeholder="CEO, Diretor..." required /></div>
+        </div>
+        <div class="fg"><label class="fl" for="empresa">Nome da indústria</label><input class="fi" type="text" id="empresa" name="empresa" placeholder="Razão social ou nome fantasia" required /></div>
+        <div class="fr">
+          <div class="fg">
+            <label class="fl" for="segmento">Segmento</label>
+            <select class="fs" id="segmento" name="segmento" required>
+              <option value="" disabled selected>Selecione...</option>
+              <option>Alimentos e Bebidas</option>
+              <option>Agronegócio</option>
+              <option>Metalurgia / Siderurgia</option>
+              <option>Química / Petroquímica</option>
+              <option>Têxtil / Vestuário</option>
+              <option>Construção Civil</option>
+              <option>Papel e Celulose</option>
+              <option>Farmacêutica</option>
+              <option>Máquinas e Equipamentos</option>
+              <option>Outro segmento industrial</option>
+            </select>
+          </div>
+          <div class="fg">
+            <label class="fl" for="faturamento">Faturamento anual</label>
+            <select class="fs" id="faturamento" name="faturamento" required>
+              <option value="" disabled selected>Selecione...</option>
+              <option>R$ 5M – R$ 20M</option>
+              <option>R$ 20M – R$ 50M</option>
+              <option>R$ 50M – R$ 100M</option>
+              <option>Acima de R$ 100M</option>
+            </select>
+          </div>
+        </div>
+        <div class="fg"><label class="fl" for="telefone">WhatsApp / Telefone</label><input class="fi" type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" required /></div>
+        <div class="fg"><label class="fl" for="email">E-mail corporativo</label><input class="fi" type="email" id="email" name="email" placeholder="nome@empresa.com.br" required /></div>
+        <div class="fg"><label class="fl" for="desafio">Qual é o seu maior desafio atual?</label><textarea class="ft" id="desafio" name="desafio" placeholder="Conte brevemente o que impede seu crescimento hoje..."></textarea></div>
+
+        <button type="submit" class="fsub">Solicitar avaliação estratégica</button>
+        <p class="fdisclaimer">Sem spam. Sem proposta automática. Uma conversa real com quem entende de indústria.</p>
+
+        <div id="form-success">
+          <div id="success-icon">✓</div>
+          <p style="font-size:20px;font-weight:800;color:#91FF56;margin-bottom:8px;">Avaliação recebida!</p>
+          <p style="font-size:14px;color:#A3C6D5;line-height:1.6;">Nossa equipe analisará seu perfil e entrará em contato em breve.</p>
+        </div>
+      </form>
+    </div>
+
+  </div>
+</div>
+
+<!-- ── FOOTER ────────────────────────────────────────── -->
+<footer>
+  <a href="#" class="logo"><span class="logo-text">action<span class="logo-plus">+</span></span></a>
+  <ul class="footer-links">
+    <li><a href="https://agenciaaction.com/" target="_blank">Site oficial</a></li>
+    <li><a href="#metodologia">Metodologia</a></li>
+    <li><a href="#formulario">Avaliação</a></li>
+  </ul>
+  <p class="footer-copy">&copy; 2026 Action+. Todos os direitos reservados.</p>
+</footer>
+
+<!-- Cloudflare Web Analytics -->
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1179612a87f3489a84803b9872e7668e"}'></script>
+
+<!-- Lead tracking -->
+<script>
+  document.getElementById('lead-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    if (typeof fbq === 'function') fbq('track', 'Lead');
+    Array.from(this.elements).forEach(function(el) { el.style.display = 'none'; });
+    document.getElementById('form-success').style.display = 'block';
+  });
+</script>
+
+</body>
+</html>
